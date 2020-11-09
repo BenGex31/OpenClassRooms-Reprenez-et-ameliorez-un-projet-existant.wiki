@@ -52,7 +52,7 @@ La base de données est un tableau d’objets qui représentent les différentes
 * **Store.prototype.save** : enregistre (si elle n’existe pas) ou met à jour (si elle existe) une entrée dans la
 base de données (avec un ID unique).
 * **Store.prototype.remove** : supprime une entrée de la base de données (d’après sont ID).
-## * **Store.prototype.drop** : efface entièrement la base de données.
+* **Store.prototype.drop** : efface entièrement la base de données.
 
 ### app.js
 
