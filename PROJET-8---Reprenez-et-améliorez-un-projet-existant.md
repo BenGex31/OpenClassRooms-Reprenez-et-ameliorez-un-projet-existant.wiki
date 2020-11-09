@@ -8,13 +8,35 @@ Utilisation du Framework JavaScript pour la réalisation des tests unitaires de 
 
 ## 2. Arborescence
 
-[Arborescence](file:///Users/benjamindesole/Google%20Drive/OpenClassRooms/DAF_Benjamin-Desole/Projet_8/P8_04_Am%C3%A9lioration_Projet/img/arborescence.png)
+Projet 8
+* **index.html**
+* **licence.md**
+* **package.json**
+* **js**
+   * app.js
+   * controller.js
+   * helpers.js
+   * model.js
+   * store.js
+   * template.js
+   * view.js
+ * **nodes_modules**
+   * jasmine-core
+   * todomvc-app-css
+   * todomvc-common
+ * **test**
+   * ControllerSpec.js
+   * SpecRunner.html
 
-* Le fichier index.html lance l’application dans le navigateur.
-* Le fichier package.json liste les dépendances nécessaires à installer avec npm.
-* Le dossier js contient tous les fichiers JavaScript nécessaire pour le fonctionnement de l’application.
-* Le dossier node_modules contient toutes les packages node / dépendances nécessaires au projet : les feuilles de style CSS de l’application et le Framework Jasmine pour la réalisation des tests unitaires.
-* Le dossier test contient les tests unitaires qui utilisent Jasmine : un fichier JavaScript et une page html pour
+Le fichier **index.html** lance l’application dans le navigateur.
+
+Le fichier **package.json** liste les dépendances nécessaires à installer avec npm.
+
+Le dossier **js** contient tous les fichiers JavaScript nécessaire pour le fonctionnement de l’application.
+
+Le dossier **node_modules** contient toutes les packages node / dépendances nécessaires au projet : les feuilles de style CSS de l’application et le Framework Jasmine pour la réalisation des tests unitaires.
+
+Le dossier test contient les tests unitaires qui utilisent Jasmine : un fichier JavaScript et une page html pour
 visualiser les résultats de tests.
 
 ## 3. Architecture MCV
@@ -58,8 +80,7 @@ base de données (avec un ID unique).
 
 Ce fichier sert de point d’entrée de l’application. Il permet de lancer l’application, d’initialiser la base de données (store), le modèle (model), le template (template), la vue (view) et le contrôleur (controller).
 * **Todo** : initialise l’ensemble de l’application.
-* **setView** : gère le chargement de la vue via le contrôleur en fonction de l’url. La fonction est appelée au
-chargement de la page et lors de changement d’url (#/, #/active, #/completed).
+* **setView** : gère le chargement de la vue via le contrôleur en fonction de l’url. La fonction est appelée au chargement de la page et lors de changement d’url (#/, #/active, #/completed).
 
 ### controller.js
 
@@ -134,3 +155,19 @@ Comme vu précédemment, le fichier helpers.js fournis des raccourcis qui sont u
 * Lors d'une action ou de changements causés par l’utilisateur, le fichier **controller.js** notifie **model.js** pour mettre à jour la base de données, et **view.js** pour mettre à jour le visuel.
 * Le fichier **store.js** enregistre la donnée elle-même dans le LocalStorage et le fichier **model.js** communique avec le fichier **store.js**.
 * Le fichier **view.js** met en place l’HTML en communiquant avec le fichier **template.js**.
+
+## 6. Tests unitaires
+Les tests sont détaillés dans le fichier **ControllerSpec.js** situé dans le dossier test. Pour les lancer, il suffit d’ouvrir le fichier **SpecRunner.html**, également situé dans le dossier test, dans votre navigateur.
+
+**Les tests suivants ont été complétés** : 
+* _should show entries on start-up_
+* _should show active entries_
+* _should show completed entries_
+* _should highlight "All" filter by default_
+* _should highlight "Active" filter when switching to active view_
+* _should toggle all todos to completed_
+* _should update the view_
+* _should add a new todo to the model_
+* _should remove an entry from the model_
+
+Plus d'informations sur l'utilisation du Framework Jasmine => [Lien github](https://jasmine.github.io/)
