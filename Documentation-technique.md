@@ -4,7 +4,7 @@
 
 Le site est développé en **HTML5** concernant le langage de mise en fonds, en **CSS3** pour la mise en forme et en **Javascript** (ECMAScript 5 pour la programmation fonctionnelle.
 
-Utilisation du Framework JavaScript pour la réalisation des tests unitaires de cette application.
+Utilisation du Framework Jasmine pour la réalisation des tests unitaires de cette application.
 
 ## 2. Arborescence
 
