@@ -39,9 +39,9 @@ Le dossier **node_modules** contient toutes les packages node / dépendances né
 Le dossier test contient les tests unitaires qui utilisent Jasmine : un fichier JavaScript et une page html pour
 visualiser les résultats de tests.
 
-## 3. Architecture MCV
+## 3. Architecture MVC
 
-L'application est structurée sur une architecture de type **MCV** (Model / View / Controller).
+L'application est structurée sur une architecture de type **MVC** (Model / View / Controller).
 
 L’objectif du MVC est de séparer la logique du code en trois parties distinctes :
 * **Model** : élément qui contient les données et la logique en rapport avec les données (lecture,
