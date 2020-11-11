@@ -32,7 +32,7 @@ Le fichier **index.html** lance l’application dans le navigateur.
 
 Le fichier **package.json** liste les dépendances nécessaires à installer avec npm.
 
-Le dossier **js** contient tous les fichiers JavaScript nécessaire pour le fonctionnement de l’application.
+Le dossier **js** contient tous les fichiers JavaScript nécessaires pour le fonctionnement de l’application.
 
 Le dossier **node_modules** contient toutes les packages node / dépendances nécessaires au projet : les feuilles de style CSS de l’application et le Framework Jasmine pour la réalisation des tests unitaires.
 
