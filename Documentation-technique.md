@@ -2,7 +2,7 @@
 
 ## 1. Technologie
 
-Le site est développé en **HTML5** concernant le langage de mise en fonds, en **CSS3** pour la mise en forme et en **Javascript** (ECMAScript 5 pour la programmation fonctionnelle.
+Le site est développé en **HTML5** concernant le langage de mise en fonds, en **CSS3** pour la mise en forme et en **Javascript** (ECMAScript 5) pour la programmation fonctionnelle.
 
 Utilisation du Framework Jasmine pour la réalisation des tests unitaires de cette application.
 
