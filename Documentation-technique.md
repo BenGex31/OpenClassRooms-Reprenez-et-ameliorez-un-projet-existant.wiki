@@ -154,7 +154,7 @@ Comme vu précédemment, le fichier helpers.js fournis des raccourcis qui sont u
 * Le fichier **app.js** sert de point d’entrée de l’application. En effet, il va initialiser les différents objets.
 * Lors d'une action ou de changements causés par l’utilisateur, le fichier **controller.js** notifie **model.js** pour mettre à jour la base de données, et **view.js** pour mettre à jour le visuel.
 * Le fichier **store.js** enregistre la donnée elle-même dans le LocalStorage et le fichier **model.js** communique avec le fichier **store.js**.
-* Le fichier **view.js** met en place l’HTML en communiquant avec le fichier **template.js**.
+* Le fichier **view.js** met en place la page HTML en communiquant avec le fichier **template.js**.
 
 ## 6. Tests unitaires
 Les tests sont détaillés dans le fichier **ControllerSpec.js** situé dans le dossier test. Pour les lancer, il suffit d’ouvrir le fichier **SpecRunner.html**, également situé dans le dossier test, dans votre navigateur.
